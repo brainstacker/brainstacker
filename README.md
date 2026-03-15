@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Brian Mutsinzi  👋
 
-<!--
-**brainstacker/brainstacker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer who thinks in systems and builds in silence.
+I write code that doesn't need comments — close to the metal when it counts, high in the stack when it matters.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech stack
+`Python` `Java` `JavaScript` `Node.js` `Assembly`
+
+---
+
+### 🚀 Featured projects
+- **SynapseAPI** — Lightweight REST framework in Python with built-in auth, rate limiting & modular routing.
+- **NexQueue** — Node.js job queue & task scheduler with priority queues, retries & WebSocket monitoring.
+- **ByteTrace** — Low-level memory profiler in Assembly + C that flags heap leaks with minimal overhead.
+
+---
+
+### 📊 GitHub stats
+![Brian's GitHub stats](https://github-readme-stats.vercel.app/api?username=BrainStacker&show_icons=true&theme=default)
+![Top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=BrainStacker&layout=compact&theme=default)
+
+---
+
+### 🤝 Open source
+Always open to collaborating on backend tools, developer infrastructure, and low-level systems work.
+Feel free to open an issue or reach out directly.
+
+---
